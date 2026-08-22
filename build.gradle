@@ -1,0 +1,153 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net' }
+        mavenCentral()
+        jcenter()
+    }
+    dependencies {
+        classpath 'net.minecraftforge.gradle:ForgeGradle:2.3-SNAPSHOT'
+    }
+}
+
+apply plugin: 'net.minecraftforge.gradle.forge'
+
+import java.util.regex.Matcher
+import java.util.zip.ZipFile
+
+version = project.modVersion
+group = 'com.linfox.deeperinbedrock'
+archivesBaseName = 'deeperinthecaves3'
+
+sourceCompatibility = targetCompatibility = JavaVersion.VERSION_1_8
+compileJava.options.encoding = 'UTF-8'
+
+minecraft {
+    version = project.forgeVersion
+    runDir = 'run'
+    mappings = project.mcpMappings
+}
+
+repositories {
+    mavenCentral()
+}
+
+// The released JAR stores references to Minecraft members under stable SRG names.
+// ForgeGradle's source workspace exposes MCP names, so the canonical restored source
+// is kept verbatim in src/restoredSrg/java and deterministically name-remapped before
+// compilation. This changes identifiers only; it does not rewrite program logic.
+def restoredSrgDir = file('src/restoredSrg/java')
+def generatedMcpDir = file("$buildDir/generated-src/mcp")
+def mappingCacheDir = file("$buildDir/restoration-mappings")
+def defaultMappingUrl = 'https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp_stable/39-1.12/mcp_stable-39-1.12.zip'
+
+task remapRestoredSources {
+    description = 'Map restored SRG Minecraft member names to MCP stable_39 names.'
+    inputs.dir restoredSrgDir
+    outputs.dir generatedMcpDir
+
+    doLast {
+        mappingCacheDir.mkdirs()
+        File mappingZip
+        if (project.hasProperty('mcpMappingsZip')) {
+            mappingZip = file(project.property('mcpMappingsZip'))
+            if (!mappingZip.isFile()) {
+                throw new GradleException("mcpMappingsZip does not exist: ${mappingZip}")
+            }
+        } else {
+            mappingZip = new File(mappingCacheDir, 'mcp_stable-39-1.12.zip')
+            if (!mappingZip.isFile()) {
+                logger.lifecycle("Downloading MCP stable_39 mappings from ${defaultMappingUrl}")
+                mappingZip.withOutputStream { out ->
+                    new URL(defaultMappingUrl).withInputStream { input -> out << input }
+                }
+            }
+        }
+
+        Map<String, String> names = [:]
+        ZipFile zip = new ZipFile(mappingZip)
+        try {
+            ['fields.csv', 'methods.csv'].each { entryName ->
+                def entry = zip.getEntry(entryName)
+                if (entry == null) {
+                    throw new GradleException("Mapping archive has no ${entryName}: ${mappingZip}")
+                }
+                zip.getInputStream(entry).withReader('UTF-8') { reader ->
+                    boolean header = true
+                    reader.eachLine { line ->
+                        if (header) { header = false; return }
+                        String[] parts = line.split(',', 3)
+                        if (parts.length >= 2 && parts[0] && parts[1]) {
+                            names[parts[0]] = parts[1]
+                        }
+                    }
+                }
+            }
+        } finally {
+            zip.close()
+        }
+
+        delete generatedMcpDir
+        generatedMcpDir.mkdirs()
+        def tokenPattern = ~/\b(?:func|field)_\d+_[A-Za-z0-9_]+\b/
+        Set<String> unresolved = new TreeSet<>()
+
+        fileTree(restoredSrgDir).matching { include '**/*.java' }.each { File source ->
+            String text = source.getText('UTF-8')
+            Matcher matcher = tokenPattern.matcher(text)
+            StringBuffer remapped = new StringBuffer()
+            while (matcher.find()) {
+                String token = matcher.group()
+                String replacement = names[token]
+                if (replacement == null) {
+                    unresolved.add(token)
+                    replacement = token
+                }
+                matcher.appendReplacement(remapped, Matcher.quoteReplacement(replacement))
+            }
+            matcher.appendTail(remapped)
+            File relative = new File(restoredSrgDir.toURI().relativize(source.toURI()).getPath())
+            File target = new File(generatedMcpDir, relative.path)
+            target.parentFile.mkdirs()
+            target.setText(remapped.toString(), 'UTF-8')
+        }
+
+        if (!unresolved.isEmpty()) {
+            throw new GradleException('MCP stable_39 is missing restored SRG names:\n  ' + unresolved.join('\n  '))
+        }
+    }
+}
+
+sourceSets {
+    main {
+        java.setSrcDirs([generatedMcpDir])
+        resources.setSrcDirs(['src/main/resources'])
+    }
+}
+
+compileJava.dependsOn remapRestoredSources
+
+processResources {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+jar {
+    manifest {
+        attributes 'Manifest-Version': '1.0'
+    }
+}
+
+task verifyRestoration {
+    description = 'Fail closed if restoration topology/provenance invariants drift.'
+    doLast {
+        def sourceFiles = fileTree(restoredSrgDir).matching { include '**/*.java' }.files
+        if (sourceFiles.size() != 123) {
+            throw new GradleException("Expected 123 restored Java source units, found ${sourceFiles.size()}")
+        }
+        File originHash = file('restoration/original-jar.sha256')
+        if (!originHash.text.startsWith('e6bd3786a9d87ad12c9a75e460b638bc8fdb2b949f1a6c00852ec249d64d0779')) {
+            throw new GradleException('Original JAR provenance hash changed unexpectedly')
+        }
+    }
+}
+
+check.dependsOn verifyRestoration

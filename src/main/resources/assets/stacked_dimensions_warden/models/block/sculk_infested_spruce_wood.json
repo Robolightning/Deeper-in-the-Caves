@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "stacked_dimensions_warden:blocks/infested_sculk_log",
+    "particle": "stacked_dimensions_warden:blocks/infested_sculk_log"
+  }
+}

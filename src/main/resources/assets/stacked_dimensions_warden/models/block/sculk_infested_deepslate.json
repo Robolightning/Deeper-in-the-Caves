@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "stacked_dimensions_warden:blocks/sculk_in_deepslate",
+    "particle": "stacked_dimensions_warden:blocks/sculk_in_deepslate"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "group": "stacked_dimensions_warden",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 2",
+    "345"
+  ],
+  "key": {
+    "0": {
+      "item": "stacked_dimensions_warden:sculk_tendril"
+    },
+    "2": {
+      "item": "stacked_dimensions_warden:sculk_tendril"
+    },
+    "3": {
+      "item": "stacked_dimensions_warden:sculk_block"
+    },
+    "4": {
+      "item": "stacked_dimensions_warden:sculk_block"
+    },
+    "5": {
+      "item": "stacked_dimensions_warden:sculk_block"
+    }
+  },
+  "result": {
+    "item": "stacked_dimensions_warden:sculk_sensor_inactive",
+    "count": 6
+  }
+}

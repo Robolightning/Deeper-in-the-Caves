@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "stacked_dimensions_warden:blocks/sculk_sensor_top",
+    "up": "stacked_dimensions_warden:blocks/sculk_sensor_bottom",
+    "north": "stacked_dimensions_warden:blocks/sculk_shrieker_side",
+    "east": "stacked_dimensions_warden:blocks/sculk_shrieker_side",
+    "south": "stacked_dimensions_warden:blocks/sculk_shrieker_side",
+    "west": "stacked_dimensions_warden:blocks/sculk_shrieker_side",
+    "particle": "stacked_dimensions_warden:blocks/sculk_sensor_top"
+  }
+}

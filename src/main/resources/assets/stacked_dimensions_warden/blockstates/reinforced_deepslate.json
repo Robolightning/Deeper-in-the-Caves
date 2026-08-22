@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "normal": {
+      "model": "stacked_dimensions_warden:reinforced_deepslate"
+    },
+    "facing=south": {
+      "model": "stacked_dimensions_warden:reinforced_deepslate"
+    },
+    "facing=north": {
+      "model": "stacked_dimensions_warden:reinforced_deepslate"
+    },
+    "facing=east": {
+      "model": "stacked_dimensions_warden:reinforced_deepslate",
+      "x": 90
+    },
+    "facing=west": {
+      "model": "stacked_dimensions_warden:reinforced_deepslate",
+      "x": 90
+    },
+    "facing=up": {
+      "model": "stacked_dimensions_warden:reinforced_deepslate",
+      "x": 90,
+      "y": 90
+    },
+    "facing=down": {
+      "model": "stacked_dimensions_warden:reinforced_deepslate",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

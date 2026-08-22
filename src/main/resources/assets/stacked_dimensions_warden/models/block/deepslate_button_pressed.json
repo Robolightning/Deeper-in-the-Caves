@@ -1,0 +1,6 @@
+{
+  "parent": "block/button_pressed",
+  "textures": {
+    "texture": "stacked_dimensions_warden:blocks/deepslate"
+  }
+}

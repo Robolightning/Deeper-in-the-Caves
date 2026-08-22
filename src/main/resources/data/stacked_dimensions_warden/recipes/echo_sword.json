@@ -1,0 +1,21 @@
+{
+  "group": "stacked_dimensions_warden",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0",
+    "0",
+    "2"
+  ],
+  "key": {
+    "0": {
+      "item": "stacked_dimensions_warden:echo_ingot"
+    },
+    "2": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "stacked_dimensions_warden:echo_sword",
+    "count": 1
+  }
+}

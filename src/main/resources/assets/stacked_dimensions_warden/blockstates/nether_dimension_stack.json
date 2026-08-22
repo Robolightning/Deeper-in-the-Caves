@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": {
+      "model": "stacked_dimensions_warden:nether_dimension_stack"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "stacked_dimensions_warden:custom/deep_lamp",
+  "textures": {
+    "all": "stacked_dimensions_warden:blocks/deep_lamp_top",
+    "particle": "stacked_dimensions_warden:blocks/deep_lamp_top",
+    "0": "stacked_dimensions_warden:blocks/deep_lamp_bottom",
+    "1": "stacked_dimensions_warden:blocks/deep_lamp_top"
+  }
+}

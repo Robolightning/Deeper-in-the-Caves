@@ -1,0 +1,8 @@
+{
+  "parent": "block/half_slab",
+  "textures": {
+    "bottom": "stacked_dimensions_warden:blocks/deepslate_top",
+    "top": "stacked_dimensions_warden:blocks/deepslate_top",
+    "side": "stacked_dimensions_warden:blocks/deepslate_top"
+  }
+}

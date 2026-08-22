@@ -1,0 +1,22 @@
+{
+  "group": "stacked_dimensions_warden",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012"
+  ],
+  "key": {
+    "0": {
+      "item": "stacked_dimensions_warden:grimstone_tiles"
+    },
+    "1": {
+      "item": "stacked_dimensions_warden:grimstone_tiles"
+    },
+    "2": {
+      "item": "stacked_dimensions_warden:grimstone_tiles"
+    }
+  },
+  "result": {
+    "item": "stacked_dimensions_warden:grimstone_tiles_slab",
+    "count": 6
+  }
+}

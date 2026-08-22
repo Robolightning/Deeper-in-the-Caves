@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    },
+    "age=1": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    },
+    "age=2": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    },
+    "age=3": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    },
+    "age=4": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    },
+    "age=5": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    },
+    "age=6": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    },
+    "age=7": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    },
+    "age=8": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    },
+    "age=9": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    },
+    "age=10": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    },
+    "age=11": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    },
+    "age=12": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    },
+    "age=13": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    },
+    "age=14": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    },
+    "age=15": {
+      "model": "stacked_dimensions_warden:deepslate_pillar"
+    }
+  }
+}

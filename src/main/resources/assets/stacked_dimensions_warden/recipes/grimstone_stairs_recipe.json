@@ -1,0 +1,33 @@
+{
+  "group": "stacked_dimensions_warden",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0  ",
+    "34 ",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "stacked_dimensions_warden:deepslate"
+    },
+    "3": {
+      "item": "stacked_dimensions_warden:deepslate"
+    },
+    "4": {
+      "item": "stacked_dimensions_warden:deepslate"
+    },
+    "6": {
+      "item": "stacked_dimensions_warden:deepslate"
+    },
+    "7": {
+      "item": "stacked_dimensions_warden:deepslate"
+    },
+    "8": {
+      "item": "stacked_dimensions_warden:deepslate"
+    }
+  },
+  "result": {
+    "item": "stacked_dimensions_warden:grimstone_stairs",
+    "count": 4
+  }
+}

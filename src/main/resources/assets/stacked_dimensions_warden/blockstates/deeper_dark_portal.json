@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "stacked_dimensions_warden:deeper_dark_portal_ew"
+    },
+    "axis=x": {
+      "model": "stacked_dimensions_warden:deeper_dark_portal_ns"
+    },
+    "inventory": {
+      "model": "stacked_dimensions_warden:deeper_dark_portal_ns"
+    }
+  }
+}

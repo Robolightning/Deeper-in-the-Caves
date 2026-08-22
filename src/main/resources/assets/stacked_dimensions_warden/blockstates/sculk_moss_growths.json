@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "type=dandelion": {
+      "model": "stacked_dimensions_warden:sculk_moss_growths"
+    }
+  }
+}

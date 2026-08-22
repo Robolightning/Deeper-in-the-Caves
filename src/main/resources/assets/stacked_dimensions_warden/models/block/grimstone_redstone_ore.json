@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "stacked_dimensions_warden:blocks/grimstone_redstone_ore",
+    "particle": "stacked_dimensions_warden:blocks/grimstone_redstone_ore"
+  }
+}

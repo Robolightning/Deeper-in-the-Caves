@@ -1,0 +1,11 @@
+{
+  "parent": "stacked_dimensions_warden:custom/sculk_sensor",
+  "textures": {
+    "all": "stacked_dimensions_warden:blocks/sculk_sensor_side",
+    "particle": "stacked_dimensions_warden:blocks/sculk_sensor_side",
+    "side": "stacked_dimensions_warden:blocks/sculk_sensor_side",
+    "top": "stacked_dimensions_warden:blocks/sculk_sensor_top",
+    "bottom": "stacked_dimensions_warden:blocks/sculk_sensor_bottom",
+    "tendrils": "stacked_dimensions_warden:blocks/sculk_sensor_tendril_inactive"
+  }
+}

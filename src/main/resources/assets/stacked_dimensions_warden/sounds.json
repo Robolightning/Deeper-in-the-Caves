@@ -1,0 +1,187 @@
+{
+  "entity.warden.hurt": {
+    "category": "hostile",
+    "subtitle": "subtitles.entity.warden.hurt",
+    "sounds": [
+      {
+        "name": "stacked_dimensions_warden:warden_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "entity.sculk_zombie.idle": {
+    "category": "hostile",
+    "subtitle": "subtitles.entity.sculk_zombie.idle",
+    "sounds": [
+      {
+        "name": "stacked_dimensions_warden:sculk_zombie_idle1",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:sculk_zombie_idle2",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:sculk_zombie_idle3",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:sculk_zombie_idle4",
+        "stream": false
+      }
+    ]
+  },
+  "entity.sculk_zombie.hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "stacked_dimensions_warden:sculk_zombie_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "music_disc.warden_apparition": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "stacked_dimensions_warden:warden_apparition_disc_20",
+        "stream": true
+      }
+    ]
+  },
+  "block.sculk_sensor": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "stacked_dimensions_warden:sculk_clicking1",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:sculk_clicking2",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:sculk_clicking3",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:sculk_clicking4",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:sculk_clicking5",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:sculk_clicking6",
+        "stream": false
+      }
+    ]
+  },
+  "block.sculk_sensor.stop": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "stacked_dimensions_warden:sculk_clicking_stop1",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:sculk_clicking_stop2",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:sculk_clicking_stop3",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:sculk_clicking_stop4",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:sculk_clicking_stop5",
+        "stream": false
+      }
+    ]
+  },
+  "block.sculk_trap": {
+    "category": "block",
+    "subtitle": "subtitles.block.sculk_trap",
+    "sounds": [
+      {
+        "name": "stacked_dimensions_warden:sculk_trap",
+        "stream": false
+      }
+    ]
+  },
+  "entity.warden.heart_beat": {
+    "category": "hostile",
+    "subtitle": "subtitles.entity.warden.heart_beat",
+    "sounds": [
+      {
+        "name": "stacked_dimensions_warden:heart_beat",
+        "stream": false
+      }
+    ]
+  },
+  "entity.warden.idle": {
+    "category": "hostile",
+    "subtitle": "subtitles.entity.warden.idle",
+    "sounds": [
+      {
+        "name": "stacked_dimensions_warden:warden_idle1",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:warden_idle2",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:warden_idle3",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:warden_idle4",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:warden_idle5",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:warden_idle6",
+        "stream": false
+      },
+      {
+        "name": "stacked_dimensions_warden:warden_idle7",
+        "stream": false
+      }
+    ]
+  },
+  "entity.warden.breath": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "stacked_dimensions_warden:warden_breath",
+        "stream": false
+      }
+    ]
+  },
+  "disc5.yeahhhhhhh": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "stacked_dimensions_warden:disc5",
+        "stream": true
+      }
+    ]
+  },
+  "music.deep_dark": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "stacked_dimensions_warden:deep_dark",
+        "stream": true
+      }
+    ]
+  }
+}

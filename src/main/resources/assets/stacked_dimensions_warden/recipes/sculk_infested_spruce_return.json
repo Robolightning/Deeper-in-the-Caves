@@ -1,0 +1,14 @@
+{
+  "group": "stacked_dimensions_warden",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "stacked_dimensions_warden:sculk_infested_spruce_wood"
+    }
+  ],
+  "result": {
+    "item": "minecraft:log",
+    "data": 1,
+    "count": 1
+  }
+}

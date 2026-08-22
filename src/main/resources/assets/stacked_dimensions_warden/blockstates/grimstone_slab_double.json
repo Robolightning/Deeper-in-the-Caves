@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "variant=default": {
+      "model": "stacked_dimensions_warden:grimstone_slab_double"
+    }
+  }
+}

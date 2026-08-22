@@ -1,0 +1,16 @@
+{
+  "group": "stacked_dimensions_warden",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0"
+  ],
+  "key": {
+    "0": {
+      "item": "stacked_dimensions_warden:hardstone"
+    }
+  },
+  "result": {
+    "item": "stacked_dimensions_warden:smooth_hardstone",
+    "count": 1
+  }
+}

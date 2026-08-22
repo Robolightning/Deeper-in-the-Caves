@@ -1,0 +1,27 @@
+{
+  "group": "stacked_dimensions_warden",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    " 3",
+    " 5"
+  ],
+  "key": {
+    "0": {
+      "item": "stacked_dimensions_warden:amethyst_shard"
+    },
+    "1": {
+      "item": "stacked_dimensions_warden:amethyst_shard"
+    },
+    "3": {
+      "item": "minecraft:stick"
+    },
+    "5": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "stacked_dimensions_warden:amethyst_hoe",
+    "count": 1
+  }
+}

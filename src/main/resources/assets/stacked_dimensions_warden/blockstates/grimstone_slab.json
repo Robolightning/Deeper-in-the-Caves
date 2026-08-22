@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=bottom,variant=default": {
+      "model": "stacked_dimensions_warden:grimstone_slab"
+    },
+    "half=top,variant=default": {
+      "model": "stacked_dimensions_warden:grimstone_slab_top"
+    }
+  }
+}

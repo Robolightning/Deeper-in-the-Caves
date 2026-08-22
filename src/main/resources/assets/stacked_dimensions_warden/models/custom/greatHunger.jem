@@ -1,0 +1,51 @@
+{
+	"texture": "great_hunger.png",
+	"textureSize": [64, 64],
+	"models": [
+		{
+			"part": "left_leg",
+			"id": "left_leg",
+			"invertAxis": "xy",
+			"translate": [-6, -7, 8],
+			"boxes": [
+				{"coordinates": [-4, 0, -2, 3, 6, 3], "textureOffset": [24, 24]}
+			]
+		},
+		{
+			"part": "right_leg",
+			"id": "right_leg",
+			"invertAxis": "xy",
+			"translate": [4, -6, 4],
+			"boxes": [
+				{"coordinates": [1, 0, -2, 3, 6, 3], "textureOffset": [12, 24]}
+			]
+		},
+		{
+			"part": "left_leg2",
+			"id": "left_leg2",
+			"invertAxis": "xy",
+			"translate": [-2, -6, -2],
+			"boxes": [
+				{"coordinates": [-4, 0, 4, 3, 6, 3], "textureOffset": [0, 24]}
+			]
+		},
+		{
+			"part": "right_leg2",
+			"id": "right_leg2",
+			"invertAxis": "xy",
+			"translate": [3, -6, -2],
+			"boxes": [
+				{"coordinates": [1, 0, 4, 3, 6, 3], "textureOffset": [0, 0]}
+			]
+		},
+		{
+			"part": "bone",
+			"id": "bone",
+			"invertAxis": "xy",
+			"translate": [-2.5, -9.5, 10.5],
+			"boxes": [
+				{"coordinates": [-5, 6, -7, 10, 9, 15], "textureOffset": [0, 0]}
+			]
+		}
+	]
+}

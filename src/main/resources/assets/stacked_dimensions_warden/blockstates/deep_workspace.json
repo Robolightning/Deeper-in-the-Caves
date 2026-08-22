@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": {
+      "model": "stacked_dimensions_warden:deep_workspace"
+    }
+  }
+}

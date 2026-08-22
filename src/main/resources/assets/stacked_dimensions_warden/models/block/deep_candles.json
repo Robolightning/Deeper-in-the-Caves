@@ -1,0 +1,7 @@
+{
+  "parent": "stacked_dimensions_warden:custom/deeper_candle",
+  "textures": {
+    "all": "stacked_dimensions_warden:blocks/deep_candle",
+    "particle": "stacked_dimensions_warden:blocks/deeper_candle"
+  }
+}

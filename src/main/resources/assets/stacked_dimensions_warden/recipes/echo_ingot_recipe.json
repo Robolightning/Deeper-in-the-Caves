@@ -1,0 +1,22 @@
+{
+  "group": "stacked_dimensions_warden",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012"
+  ],
+  "key": {
+    "0": {
+      "item": "stacked_dimensions_warden:echo_shard"
+    },
+    "1": {
+      "item": "stacked_dimensions_warden:echo_shard"
+    },
+    "2": {
+      "item": "stacked_dimensions_warden:echo_shard"
+    }
+  },
+  "result": {
+    "item": "stacked_dimensions_warden:echo_ingot",
+    "count": 1
+  }
+}

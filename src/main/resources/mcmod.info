@@ -1,0 +1,20 @@
+[
+  {
+    "modid": "stacked_dimensions_warden",
+    "name": "Deeper In The Caves Remake",
+    "description": "A Mod that backports warden and adds a deep dark (dimension-like) found in deep of the world",
+    "version": "1.0.0",
+    "credits": "None",
+    "logoFile": "",
+    "mcversion": "1.12.2",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/linfox-stacked-dimensions-warden-edition",
+    "updateUrl": "",
+    "authorList": [
+      "Linfox"
+    ],
+    "dependencies": [],
+    "dependants": [],
+    "requiredMods": [],
+    "useDependencyInformation": "true"
+  }
+]

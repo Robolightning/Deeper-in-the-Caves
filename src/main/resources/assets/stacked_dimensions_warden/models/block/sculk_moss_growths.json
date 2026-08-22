@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "stacked_dimensions_warden:blocks/sculk_moss_growths",
+    "particle": "stacked_dimensions_warden:blocks/sculk_moss_growths"
+  }
+}

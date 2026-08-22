@@ -1,0 +1,26 @@
+{
+  "group": "stacked_dimensions_warden",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "stacked_dimensions_warden:hardstone"
+    },
+    "1": {
+      "item": "stacked_dimensions_warden:hardstone"
+    },
+    "2": {
+      "item": "stacked_dimensions_warden:hardstone"
+    },
+    "3": {
+      "item": "stacked_dimensions_warden:hardstone"
+    }
+  },
+  "result": {
+    "item": "stacked_dimensions_warden:chiseled_hardstone",
+    "count": 2
+  }
+}

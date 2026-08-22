@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "stacked_dimensions_warden:blocks/overworld_stack",
+    "particle": "stacked_dimensions_warden:blocks/overworld_stack"
+  }
+}

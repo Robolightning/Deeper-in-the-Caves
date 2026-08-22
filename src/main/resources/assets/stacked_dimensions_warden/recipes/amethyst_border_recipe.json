@@ -1,0 +1,30 @@
+{
+  "group": "stacked_dimensions_warden",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "1": {
+      "item": "stacked_dimensions_warden:amethyst_shard"
+    },
+    "3": {
+      "item": "stacked_dimensions_warden:amethyst_shard"
+    },
+    "4": {
+      "item": "stacked_dimensions_warden:deepslate"
+    },
+    "5": {
+      "item": "stacked_dimensions_warden:amethyst_shard"
+    },
+    "7": {
+      "item": "stacked_dimensions_warden:amethyst_shard"
+    }
+  },
+  "result": {
+    "item": "stacked_dimensions_warden:amethyst_border_deepslate",
+    "count": 1
+  }
+}

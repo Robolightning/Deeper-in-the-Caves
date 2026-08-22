@@ -1,0 +1,18 @@
+{
+  "group": "stacked_dimensions_warden",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "000",
+    "000",
+    "000"
+  ],
+  "key": {
+    "0": {
+      "item": "stacked_dimensions_warden:disc_fragment_5"
+    }
+  },
+  "result": {
+    "item": "stacked_dimensions_warden:music_disc_5",
+    "count": 1
+  }
+}

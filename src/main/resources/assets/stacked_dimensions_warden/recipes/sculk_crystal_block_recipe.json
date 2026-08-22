@@ -1,0 +1,42 @@
+{
+  "group": "stacked_dimensions_warden",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "stacked_dimensions_warden:sculk_crystal"
+    },
+    "1": {
+      "item": "stacked_dimensions_warden:sculk_crystal"
+    },
+    "2": {
+      "item": "stacked_dimensions_warden:sculk_crystal"
+    },
+    "3": {
+      "item": "stacked_dimensions_warden:sculk_crystal"
+    },
+    "4": {
+      "item": "stacked_dimensions_warden:sculk_crystal"
+    },
+    "5": {
+      "item": "stacked_dimensions_warden:sculk_crystal"
+    },
+    "6": {
+      "item": "stacked_dimensions_warden:sculk_crystal"
+    },
+    "7": {
+      "item": "stacked_dimensions_warden:sculk_crystal"
+    },
+    "8": {
+      "item": "stacked_dimensions_warden:sculk_crystal"
+    }
+  },
+  "result": {
+    "item": "stacked_dimensions_warden:sculk_crystal_block",
+    "count": 1
+  }
+}

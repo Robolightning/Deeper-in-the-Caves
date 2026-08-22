@@ -1,0 +1,8 @@
+{
+  "parent": "block/half_slab",
+  "textures": {
+    "bottom": "stacked_dimensions_warden:blocks/grimstone_tiles",
+    "top": "stacked_dimensions_warden:blocks/grimstone_tiles",
+    "side": "stacked_dimensions_warden:blocks/grimstone_tiles"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "stacked_dimensions_warden:items/echo_axe"
+  }
+}

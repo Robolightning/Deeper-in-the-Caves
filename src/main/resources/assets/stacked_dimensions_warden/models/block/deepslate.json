@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "stacked_dimensions_warden:blocks/deepslate_top",
+    "up": "stacked_dimensions_warden:blocks/deepslate_top",
+    "north": "stacked_dimensions_warden:blocks/deepslate",
+    "east": "stacked_dimensions_warden:blocks/deepslate",
+    "south": "stacked_dimensions_warden:blocks/deepslate",
+    "west": "stacked_dimensions_warden:blocks/deepslate",
+    "particle": "stacked_dimensions_warden:blocks/deepslate_top"
+  }
+}
