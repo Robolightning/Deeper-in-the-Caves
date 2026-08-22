@@ -67,8 +67,18 @@ extends ElementsStackedDimensionsWardenMod.ModElement {
                     return true;
                 }
             }
-            _player.field_71133_b.func_184103_al().transferPlayerToDimension(_player, dimensionID, (Teleporter)new TeleporterDirect(_player.func_71121_q()));
-            _player.field_71135_a.func_147364_a((double)DimensionManager.getWorld((int)dimensionID).func_175694_M().func_177958_n(), (double)(DimensionManager.getWorld((int)dimensionID).func_175694_M().func_177956_o() + 1), (double)DimensionManager.getWorld((int)dimensionID).func_175694_M().func_177952_p(), _player.field_70177_z, _player.field_70125_A);
+            WorldServer targetWorld = DimensionManager.getWorld((int)dimensionID);
+            if (targetWorld == null) {
+                DimensionManager.initDimension((int)dimensionID);
+                targetWorld = DimensionManager.getWorld((int)dimensionID);
+            }
+            if (targetWorld != null) {
+                _player.field_71133_b.func_184103_al().transferPlayerToDimension(_player, dimensionID, (Teleporter)new TeleporterDirect(targetWorld));
+                BlockPos spawn = targetWorld.func_175694_M();
+                _player.field_71135_a.func_147364_a((double)spawn.func_177958_n(), (double)(spawn.func_177956_o() + 1), (double)spawn.func_177952_p(), _player.field_70177_z, _player.field_70125_A);
+            } else {
+                System.err.println("Failed to load target dimension " + dimensionID + " for portal transfer");
+            }
         }
         BlockPos _bp = new BlockPos(x, y, z);
         IBlockState _bs = Blocks.field_150357_h.func_176223_P();
